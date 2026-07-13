@@ -1,0 +1,11 @@
+# WorkBuddy 内部数据（含 AI 私人记忆，不共享给同事）
+.workbuddy/
+
+# 临时/工具残留目录
+_tools/
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
