@@ -93,9 +93,9 @@ ul { list-style: none; }
 .brand {
   display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 19px; color: var(--navy-900);
 }
-.brand-mark {
-  width: 38px; height: 38px; border-radius: 10px; background: var(--navy-900);
-  display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 900; font-size: 15px;
+.brand-logo {
+  height: 40px; width: auto; object-fit: contain;
+  display: inline-block; vertical-align: middle;
 }
 .main-nav ul { display: flex; align-items: center; gap: 32px; }
 .main-nav a { font-size: 15px; font-weight: 600; color: var(--ink-2); position: relative; }
@@ -227,7 +227,7 @@ ul { list-style: none; }
 .site-footer { background: var(--navy-900); color: rgba(255, 255, 255, 0.7); padding: 70px 0 28px; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
 .footer-brand .brand { color: #fff; margin-bottom: 18px; }
-.footer-brand .brand-mark { background: var(--orange-500); }
+.footer-brand .brand-logo { height: 36px; }
 .footer-brand p { font-size: 14px; line-height: 1.8; max-width: 300px; }
 .footer-col h4 { color: #fff; font-size: 15px; font-weight: 700; margin-bottom: 18px; text-transform: uppercase; letter-spacing: 0.05em; }
 .footer-col a, .footer-col p { display: block; font-size: 14px; color: rgba(255, 255, 255, 0.65); margin-bottom: 10px; transition: color 0.2s; }
