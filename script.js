@@ -18,9 +18,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Header shadow on scroll
   const header = document.querySelector('.site-header');
-  if (header) {
-    window.addEventListener('scroll', () => {
-      header.classList.toggle('scrolled', window.scrollY > 10);
+  const progress = document.getElementById('scrollProgress');
+  const backToTop = document.getElementById('backToTop');
+  const floatingCta = document.getElementById('floatingCta');
+
+  function onScroll() {
+    const y = window.scrollY;
+    if (header) header.classList.toggle('scrolled', y > 10);
+    // Scroll progress bar
+    if (progress) {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? (y / h) * 100 : 0;
+      progress.style.width = pct + '%';
+    }
+    // Back to top + floating CTA visibility
+    const show = y > 600;
+    if (backToTop) backToTop.classList.toggle('show', show);
+    if (floatingCta) floatingCta.classList.toggle('show', y > 600);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Back to top click
+  if (backToTop) {
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
 
