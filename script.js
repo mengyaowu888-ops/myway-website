@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function onScroll() {
     const y = window.scrollY;
-    if (header) header.classList.toggle('scrolled', y > 10);
+    if (header) header.classList.toggle('scrolled', y > 120);
     // Scroll progress bar
     if (progress) {
       const h = document.documentElement.scrollHeight - window.innerHeight;
