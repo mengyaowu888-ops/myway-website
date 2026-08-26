@@ -1,18 +1,32 @@
 document.addEventListener('DOMContentLoaded', () => {
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
   // Mobile nav toggle
   const navToggle = document.querySelector('.nav-toggle');
   const mainNav = document.querySelector('.main-nav');
   if (navToggle && mainNav) {
+    const setMenuState = (open) => {
+      navToggle.classList.toggle('active', open);
+      mainNav.classList.toggle('open', open);
+      document.body.classList.toggle('nav-open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    };
+
     navToggle.addEventListener('click', () => {
-      navToggle.classList.toggle('active');
-      mainNav.classList.toggle('open');
-      document.body.classList.toggle('nav-open');
+      setMenuState(navToggle.getAttribute('aria-expanded') !== 'true');
     });
     document.querySelectorAll('.main-nav a').forEach(a => {
-      a.addEventListener('click', () => {
-        navToggle.classList.remove('active');
-        mainNav.classList.remove('open');
-      });
+      a.addEventListener('click', () => setMenuState(false));
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+        setMenuState(false);
+        navToggle.focus();
+      }
+    });
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 980) setMenuState(false);
     });
   }
 
@@ -42,13 +56,13 @@ document.addEventListener('DOMContentLoaded', () => {
   // Back to top click
   if (backToTop) {
     backToTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
     });
   }
 
   // Scroll reveal
   const revealEls = document.querySelectorAll('.reveal');
-  if (revealEls.length && 'IntersectionObserver' in window) {
+  if (revealEls.length && 'IntersectionObserver' in window && !prefersReducedMotion) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -64,7 +78,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Count-up animation for stats
   const countEls = document.querySelectorAll('[data-count]');
-  if (countEls.length && 'IntersectionObserver' in window) {
+  if (countEls.length && prefersReducedMotion) {
+    countEls.forEach(el => {
+      el.textContent = (el.getAttribute('data-count') || '0') + (el.getAttribute('data-suffix') || '');
+    });
+  } else if (countEls.length && 'IntersectionObserver' in window) {
     const countObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -85,6 +103,10 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }, { threshold: 0.5 });
     countEls.forEach(el => countObserver.observe(el));
+  } else {
+    countEls.forEach(el => {
+      el.textContent = (el.getAttribute('data-count') || '0') + (el.getAttribute('data-suffix') || '');
+    });
   }
 
   // Products filter
@@ -92,17 +114,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const productCards = document.querySelectorAll('.product-card');
   if (filterBtns.length) {
     filterBtns.forEach(btn => {
+      btn.setAttribute('aria-pressed', String(btn.classList.contains('active')));
       btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
+        filterBtns.forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
         const filter = btn.getAttribute('data-filter');
         productCards.forEach(card => {
           const category = card.getAttribute('data-category');
           if (filter === 'all' || category === filter) {
-            card.style.display = 'block';
+            card.hidden = false;
             setTimeout(() => card.classList.add('visible'), 10);
           } else {
-            card.style.display = 'none';
+            card.hidden = true;
             card.classList.remove('visible');
           }
         });
@@ -121,23 +148,25 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       const name = form.querySelector('[name="name"]')?.value.trim() || '';
       const email = form.querySelector('[name="email"]')?.value.trim() || '';
+      const company = form.querySelector('[name="company"]')?.value.trim() || '';
       const product = form.querySelector('[name="product"]')?.value || 'General Inquiry';
+      const quantity = form.querySelector('[name="quantity"]')?.value.trim() || '';
       const message = form.querySelector('[name="message"]')?.value.trim() || '';
 
       const subject = encodeURIComponent(`Inquiry from ${name} - ${product}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nEmail: ${email}\nProduct Interest: ${product}\n\nMessage:\n${message}`
+        `Name: ${name}\nEmail: ${email}\nCompany: ${company || 'Not provided'}\nProduct Interest: ${product}\nEstimated Quantity: ${quantity || 'Not provided'}\n\nMessage:\n${message}`
       );
-      // Replace with your real email before going live
       window.location.href = `mailto:info@mywaytrading.com?subject=${subject}&body=${body}`;
-      form.reset();
       const btn = form.querySelector('button[type="submit"]');
+      const note = form.querySelector('#form-note');
       if (btn) {
         const original = btn.textContent;
-        btn.textContent = 'Inquiry sent — open your email client';
+        btn.textContent = 'Email draft prepared';
         btn.disabled = true;
         setTimeout(() => { btn.textContent = original; btn.disabled = false; }, 4000);
       }
+      if (note) note.textContent = 'Your email app should open with the inquiry details. Review and send the message there.';
     });
   }
 
@@ -147,8 +176,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const target = document.querySelector(this.getAttribute('href'));
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
       }
     });
   });
 });
+

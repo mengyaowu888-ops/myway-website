@@ -5,35 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Us — MYWAY INTERNATIONAL TRADING CO., LTD.</title>
   <meta name="description" content="Learn about MYWAY INTERNATIONAL TRADING CO., LTD. — a Fuzhou-based garment manufacturer with 15+ years experience, 8 production lines and 250+ skilled workers." />
+  <meta name="theme-color" content="#0B1F33" />
+  <link rel="canonical" href="https://mywaysafety.com/about.html" />
+  <link rel="icon" type="image/png" href="images/logo-red.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About MYWAY INTERNATIONAL" />
+  <meta property="og:description" content="Meet the manufacturing team behind certified workwear supplied to brands and distributors worldwide." />
+  <meta property="og:url" content="https://mywaysafety.com/about.html" />
+  <meta property="og:image" content="https://mywaysafety.com/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://mywaysafety.com/og.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container">
       <a href="index.html" class="brand">
         <img src="images/logo-red.png" alt="MYWAY 麦威" class="brand-logo" />
         <span>MYWAY INTERNATIONAL</span>
       </a>
-      <nav class="main-nav">
+      <nav class="main-nav" id="primary-navigation" aria-label="Primary navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active">About Us</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About Us</a></li>
           <li><a href="products.html">Products</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="contact.html" class="btn btn-primary">Get a Quote</a></li>
         </ul>
       </nav>
-      <button class="nav-toggle" aria-label="Toggle menu">
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="page-hero">
       <div class="container reveal">
         <p class="eyebrow">About MYWAY</p>
@@ -208,10 +219,11 @@
   </footer>
 
   <a href="contact.html" class="floating-cta btn btn-primary" id="floatingCta">Get a Quote</a>
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
 
   <script src="script.js"></script>
 </body>
 </html>
+

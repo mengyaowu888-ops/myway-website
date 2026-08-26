@@ -5,13 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MYWAY INTERNATIONAL TRADING CO., LTD. — Professional Safety & Workwear Manufacturer</title>
   <meta name="description" content="MYWAY INTERNATIONAL TRADING CO., LTD. is a Fuzhou-based garment manufacturer and exporter since 2010, specializing in high-visibility safety wear, waterproof outdoor wear, poly/cotton workwear, fleece and softshell — certified to EN, ANSI and CSA standards." />
+  <meta name="theme-color" content="#0B1F33" />
+  <link rel="canonical" href="https://mywaysafety.com/" />
+  <link rel="icon" type="image/png" href="images/logo-red.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MYWAY INTERNATIONAL — Certified Workwear Manufacturer" />
+  <meta property="og:description" content="Factory-direct high-visibility, waterproof and industrial workwear for brands and distributors worldwide." />
+  <meta property="og:url" content="https://mywaysafety.com/" />
+  <meta property="og:image" content="https://mywaysafety.com/og.png" />
+  <meta property="og:image:alt" content="MYWAY INTERNATIONAL certified high-visibility workwear" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MYWAY INTERNATIONAL — Certified Workwear Manufacturer" />
+  <meta name="twitter:description" content="Certified workwear. Built for the world." />
+  <meta name="twitter:image" content="https://mywaysafety.com/og.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="container">
@@ -19,22 +33,22 @@
         <img src="images/logo-red.png" alt="MYWAY 麦威" class="brand-logo" />
         <span>MYWAY INTERNATIONAL</span>
       </a>
-      <nav class="main-nav">
+      <nav class="main-nav" id="primary-navigation" aria-label="Primary navigation">
         <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="products.html">Products</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><a href="contact.html" class="btn btn-primary">Get a Quote</a></li>
         </ul>
       </nav>
-      <button class="nav-toggle" aria-label="Toggle menu">
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- Full-bleed Hero -->
     <section class="hero--full">
       <div class="hero-bg">
@@ -271,7 +285,7 @@
           <div class="reveal">
             <p class="eyebrow">Global Reach</p>
             <h2 class="h2">Exporting Quality Workwear Worldwide Since 2010</h2>
-            <p class="lead" style="margin-bottom:34px">With years of international trading experience, MYWAY supplies distributors, distributors and private-label brands across Europe, North America, Australia and beyond.</p>
+            <p class="lead" style="margin-bottom:34px">With years of international trading experience, MYWAY supplies distributors and private-label brands across Europe, North America, Australia and beyond.</p>
             <div class="global-stats">
               <div class="global-stat reveal"><div class="num" data-count="30" data-suffix="+">0</div><div class="cap">Countries Served</div></div>
               <div class="global-stat reveal reveal-delay-1"><div class="num" data-count="15" data-suffix="+">0</div><div class="cap">Years Exporting</div></div>
@@ -379,7 +393,7 @@
             <p class="lead">Tell us about your product, target quantity and required standards. Our team will reply within 24 hours with a detailed quotation and sampling plan.</p>
             <ul class="inquiry-info">
               <li><span class="icon">&#9993;</span> info@mywaytrading.com</li>
-              <li><span class="icon">&#9742;</span> +86-591-XXXX-XXXX (please update)</li>
+              <li><span class="icon">&#9201;</span> Replies within one business day</li>
               <li><span class="icon">&#127970;</span> Fuzhou, Fujian, China</li>
             </ul>
           </div>
@@ -387,10 +401,10 @@
             <h3 class="h3">Send Your Inquiry</h3>
             <p class="sub">Fill out the form and we will get back to you shortly.</p>
             <form>
-              <div class="form-group"><label>Your Name</label><input type="text" name="name" placeholder="John Smith" required /></div>
-              <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="john@company.com" required /></div>
-              <div class="form-group"><label>Product Interest</label>
-                <select name="product">
+              <div class="form-group"><label for="home-name">Your Name</label><input id="home-name" type="text" name="name" placeholder="John Smith" autocomplete="name" required /></div>
+              <div class="form-group"><label for="home-email">Email</label><input id="home-email" type="email" name="email" placeholder="john@company.com" autocomplete="email" required /></div>
+              <div class="form-group"><label for="home-product">Product Interest</label>
+                <select id="home-product" name="product">
                   <option>High Visibility Garments</option>
                   <option>Poly / Cotton Workwear</option>
                   <option>Outdoor & Softshell</option>
@@ -398,9 +412,9 @@
                   <option>Other / Custom</option>
                 </select>
               </div>
-              <div class="form-group"><label>Message</label><textarea name="message" placeholder="Tell us about your requirements, quantity, target standards..."></textarea></div>
+              <div class="form-group"><label for="home-message">Message</label><textarea id="home-message" name="message" placeholder="Tell us about your requirements, quantity, target standards..." required></textarea></div>
               <button type="submit" class="btn btn-primary">Send Inquiry</button>
-              <p class="form-note">This opens your email client. For live form integration, we can connect it later.</p>
+              <p class="form-note" id="form-note" aria-live="polite">Submitting opens your email app with the inquiry details prepared.</p>
             </form>
           </div>
         </div>
@@ -446,10 +460,11 @@
   </footer>
 
   <a href="contact.html" class="floating-cta btn btn-primary" id="floatingCta">Get a Quote</a>
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
 
   <script src="script.js"></script>
 </body>
 </html>
+
