@@ -5,35 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — MYWAY INTERNATIONAL TRADING CO., LTD.</title>
   <meta name="description" content="Contact MYWAY INTERNATIONAL TRADING CO., LTD. for quotations, samples and custom garment manufacturing. Based in Fuzhou, China." />
+  <meta name="theme-color" content="#0B1F33" />
+  <link rel="canonical" href="https://mywaysafety.com/contact.html" />
+  <link rel="icon" type="image/png" href="images/logo-red.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact MYWAY INTERNATIONAL" />
+  <meta property="og:description" content="Request a quotation, sample or custom workwear development plan from MYWAY." />
+  <meta property="og:url" content="https://mywaysafety.com/contact.html" />
+  <meta property="og:image" content="https://mywaysafety.com/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://mywaysafety.com/og.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container">
       <a href="index.html" class="brand">
         <img src="images/logo-red.png" alt="MYWAY 麦威" class="brand-logo" />
         <span>MYWAY INTERNATIONAL</span>
       </a>
-      <nav class="main-nav">
+      <nav class="main-nav" id="primary-navigation" aria-label="Primary navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="products.html">Products</a></li>
-          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
           <li><a href="contact.html" class="btn btn-primary">Get a Quote</a></li>
         </ul>
       </nav>
-      <button class="nav-toggle" aria-label="Toggle menu">
+      <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="page-hero">
       <div class="container reveal">
         <p class="eyebrow">Contact Us</p>
@@ -61,14 +72,14 @@
                 <div class="icon">&#9993;</div>
                 <div>
                   <h4>Email</h4>
-                  <p>info@mywaytrading.com<br/>(please replace with your real email)</p>
+                  <p><a href="mailto:info@mywaytrading.com">info@mywaytrading.com</a><br/>Quotations, samples and product development</p>
                 </div>
               </li>
               <li>
                 <div class="icon">&#9742;</div>
                 <div>
-                  <h4>Phone</h4>
-                  <p>+86-591-XXXX-XXXX<br/>(please replace with your real number)</p>
+                  <h4>Response Time</h4>
+                  <p>Within one business day<br/>Monday – Saturday (GMT+8)</p>
                 </div>
               </li>
               <li>
@@ -86,20 +97,20 @@
             <p class="sub">Fill in the details below and we will reply as soon as possible.</p>
             <form id="contact-form">
               <div class="form-group">
-                <label>Your Name *</label>
-                <input type="text" name="name" placeholder="John Smith" required />
+                <label for="contact-name">Your Name *</label>
+                <input id="contact-name" type="text" name="name" placeholder="John Smith" autocomplete="name" required />
               </div>
               <div class="form-group">
-                <label>Email Address *</label>
-                <input type="email" name="email" placeholder="john@company.com" required />
+                <label for="contact-email">Email Address *</label>
+                <input id="contact-email" type="email" name="email" placeholder="john@company.com" autocomplete="email" required />
               </div>
               <div class="form-group">
-                <label>Company Name</label>
-                <input type="text" name="company" placeholder="Your company" />
+                <label for="contact-company">Company Name</label>
+                <input id="contact-company" type="text" name="company" placeholder="Your company" autocomplete="organization" />
               </div>
               <div class="form-group">
-                <label>Product Interest</label>
-                <select name="product">
+                <label for="contact-product">Product Interest</label>
+                <select id="contact-product" name="product">
                   <option>High Visibility Garments</option>
                   <option>Poly / Cotton Workwear</option>
                   <option>Outdoor & Softshell</option>
@@ -108,15 +119,15 @@
                 </select>
               </div>
               <div class="form-group">
-                <label>Estimated Quantity</label>
-                <input type="text" name="quantity" placeholder="e.g. 500 pcs / 1 container" />
+                <label for="contact-quantity">Estimated Quantity</label>
+                <input id="contact-quantity" type="text" name="quantity" placeholder="e.g. 500 pcs / 1 container" inputmode="numeric" />
               </div>
               <div class="form-group">
-                <label>Message *</label>
-                <textarea name="message" placeholder="Tell us about your target standards, colors, sizes, delivery country and any special requirements..." required></textarea>
+                <label for="contact-message">Message *</label>
+                <textarea id="contact-message" name="message" placeholder="Tell us about your target standards, colors, sizes, delivery country and any special requirements..." required></textarea>
               </div>
               <button type="submit" class="btn btn-primary">Send Inquiry</button>
-              <p class="form-note">This will open your email client. We can connect a live backend form before final launch.</p>
+              <p class="form-note" id="form-note" aria-live="polite">Submitting opens your email app with the inquiry details prepared.</p>
             </form>
           </div>
         </div>
@@ -189,10 +200,11 @@
   </footer>
 
   <a href="contact.html" class="floating-cta btn btn-primary" id="floatingCta">Get a Quote</a>
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
 
   <script src="script.js"></script>
 </body>
 </html>
+
