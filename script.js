@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
         `Name: ${name}\nEmail: ${email}\nProduct Interest: ${product}\n\nMessage:\n${message}`
       );
       // Replace with your real email before going live
-      window.location.href = `mailto:info@mywaytrading.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:sally@fzmyway.com?subject=${subject}&body=${body}`;
       form.reset();
       const btn = form.querySelector('button[type="submit"]');
       if (btn) {
