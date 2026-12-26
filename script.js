@@ -141,6 +141,63 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ---------- About image slider (crossfade) ---------- */
+  (function initAboutSlider() {
+    const slider = document.getElementById('aboutSlider');
+    if (!slider) return;
+    const slides = Array.from(slider.querySelectorAll('.slide'));
+    const dotsWrap = document.getElementById('aboutDots');
+    if (slides.length < 2) return;
+
+    let current = 0;
+    let timer = null;
+    const INTERVAL = 4500;
+
+    const dots = slides.map((_, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'dot' + (i === 0 ? ' is-active' : '');
+      b.setAttribute('aria-label', 'Show image ' + (i + 1));
+      b.addEventListener('click', () => { go(i); restart(); });
+      if (dotsWrap) dotsWrap.appendChild(b);
+      return b;
+    });
+
+    function go(index) {
+      if (index === current) return;
+      slides[current].classList.remove('is-active');
+      dots[current].classList.remove('is-active');
+      current = index;
+      slides[current].classList.add('is-active');
+      dots[current].classList.add('is-active');
+    }
+
+    function next() { go((current + 1) % slides.length); }
+
+    function start() {
+      stop();
+      timer = setInterval(next, INTERVAL);
+    }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function restart() { start(); }
+
+    slider.addEventListener('mouseenter', stop);
+    slider.addEventListener('mouseleave', start);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { stop(); } else { start(); }
+    });
+
+    // only run while the slider is on screen
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { start(); } else { stop(); } });
+      }, { threshold: 0.15 });
+      io.observe(slider);
+    } else {
+      start();
+    }
+  })();
+
   // Smooth scroll for anchor links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
