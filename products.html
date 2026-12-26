@@ -34,790 +34,741 @@
   </header>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero catalog-hero">
       <div class="container reveal">
         <p class="eyebrow">Product Catalog</p>
         <h1 class="h1">Our Garment Collection</h1>
-        <p class="lead">Professional safety wear, outdoor wear, workwear and fleece manufactured in Fuzhou, China. Filter by category to view the styles relevant to your market.</p>
+        <p class="lead">Professional safety wear, outdoor wear, workwear and fleece manufactured in Fuzhou, China. Select a category or search by style code to explore the collection.</p>
       </div>
     </section>
 
-    <section class="section bg-2">
+    <section class="catalog-section">
       <div class="container">
-        <div class="filter-bar reveal">
-          <button class="filter-btn active" data-filter="all">All Products</button>
-          <button class="filter-btn" data-filter="hivis">High Visibility</button>
-          <button class="filter-btn" data-filter="workwear">Workwear</button>
-          <button class="filter-btn" data-filter="outdoor">Outdoor & Softshell</button>
-          <button class="filter-btn" data-filter="fleece">Fleece</button>
-        </div>
-        <div class="product-gallery">
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/hivis/IMG_0878.jpg" alt="#WK2260 HI-VIZ PANTS" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2260 HI-VIZ PANTS</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
+        <div class="catalog-layout">
+          <aside class="catalog-sidebar" aria-label="Product categories">
+            <div class="catalog-sidebar-title">Product Categories</div>
+            <button class="cat-btn active" type="button" data-filter="all">All Products <span class="cat-count">62</span></button>
+            <button class="cat-btn" type="button" data-filter="hivis">High Visibility <span class="cat-count">16</span></button>
+            <button class="cat-btn" type="button" data-filter="workwear">Workwear <span class="cat-count">19</span></button>
+            <button class="cat-btn" type="button" data-filter="outdoor">Outdoor &amp; Softshell <span class="cat-count">20</span></button>
+            <button class="cat-btn" type="button" data-filter="fleece">Fleece <span class="cat-count">7</span></button>
+          </aside>
+
+          <div class="catalog-main">
+            <div class="catalog-head">
+              <div>
+                <h2 class="catalog-title">All products</h2>
+                <p class="catalog-sub"><span id="resultCount">62</span> styles</p>
+              </div>
+              <div class="catalog-search">
+                <input type="search" id="productSearch" placeholder="Search by code or name" aria-label="Search products" autocomplete="off" />
+              </div>
+            </div>
+
+            <div class="product-gallery" id="productGallery">
+            <article class="product-card" data-category="workwear" data-idx="0" data-code="#WK2260" data-name="HI-VIZ PANTS" data-full="#WK2260 HI-VIZ PANTS" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2260 HI-VIZ PANTS">
+              <div class="pc-thumb"><img src="images/hivis/IMG_0878.jpg" alt="#WK2260 HI-VIZ PANTS" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2260</div>
+                <div class="pc-name">HI-VIZ PANTS</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
+              </div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
                 <div class="spec"><span class="k">Contrast:</span>500D Cordura, can be put knee pad inside knee pocket</div>
-                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="1" data-code="#SS6618" data-name="HV Softshell Jacket" data-full="#SS6618 HV Softshell Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #SS6618 HV Softshell Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_0958.jpg" alt="#SS6618 HV Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6618</div>
+                <div class="pc-name">HV Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_0958.jpg" alt="#SS6618 HV Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#SS6618 HV Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Reflective tapes:</span>3M-5510 heat transfer reflective tapes &amp; waterproof zippers</div>
+                <div class="spec"><span class="k">Reflective tapes:</span>3M-5510 heat transfer reflective tapes &amp; waterproof zippers</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="2" data-code="#SS6616" data-name="HV Softshell Jacket" data-full="#SS6616 HV Softshell Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #SS6616 HV Softshell Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_0964.jpg" alt="#SS6616 HV Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6616</div>
+                <div class="pc-name">HV Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_0964.jpg" alt="#SS6616 HV Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#SS6616 HV Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Reflective tapes:</span>Local quality reflective tape</div>
+                <div class="spec"><span class="k">Reflective tapes:</span>Local quality reflective tape</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="3" data-code="#HJ1017" data-name="HV Men&#x27;s Padding Jacket 3 in 1" data-full="#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #HJ1017 HV Men&#x27;s Padding Jacket 3 in 1">
+              <div class="pc-thumb"><img src="images/hivis/IMG_0971.jpg" alt="#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#HJ1017</div>
+                <div class="pc-name">HV Men&#x27;s Padding Jacket 3 in 1</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_0971.jpg" alt="#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1</div>
-              <div class="pdesc">
-                <div class="spec spec-group">Outer jacket</div>
+              <div class="pdesc" hidden><div class="spec spec-group">Outer jacket</div>
                 <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, flame restistant and anti-static</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester mesh</div>
                 <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes &amp; concealed hood</div>
                 <div class="spec spec-group">Inner jacket</div>
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 300gsm</div>
+                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 300gsm</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="4" data-code="#HJ1017" data-name="HV Men&#x27;s Padding Jacket 3 in 1" data-full="#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #HJ1017 HV Men&#x27;s Padding Jacket 3 in 1">
+              <div class="pc-thumb"><img src="images/hivis/IMG_0980.jpg" alt="#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#HJ1017</div>
+                <div class="pc-name">HV Men&#x27;s Padding Jacket 3 in 1</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_0980.jpg" alt="#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#HJ1017 HV Men&#x27;s Padding Jacket 3 in 1</div>
-              <div class="pdesc">
-                <div class="spec spec-group">Outer jacket</div>
+              <div class="pdesc" hidden><div class="spec spec-group">Outer jacket</div>
                 <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, flame restistant and anti-static</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester mesh</div>
                 <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes &amp; concealed hood</div>
                 <div class="spec spec-group">Inner jacket</div>
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 300gsm</div>
+                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 300gsm</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="5" data-code="#WV1006" data-name="Men&#x27;s Work Vest" data-full="#WV1006 Men&#x27;s Work Vest" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #WV1006 Men&#x27;s Work Vest">
+              <div class="pc-thumb"><img src="images/hivis/IMG_0988.jpg" alt="#WV1006 Men&#x27;s Work Vest" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WV1006</div>
+                <div class="pc-name">Men&#x27;s Work Vest</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_0988.jpg" alt="#WV1006 Men&#x27;s Work Vest" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#WV1006 Men&#x27;s Work Vest</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>300D polyester oxford with PU coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>300D polyester oxford with PU coating</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester polar fleece</div>
-                <div class="spec"><span class="k">Padding:</span>100% polyester 140gsm</div>
+                <div class="spec"><span class="k">Padding:</span>100% polyester 140gsm</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="6" data-code="#HV2216" data-name="HV Men&#x27;s Vest" data-full="#HV2216 HV Men&#x27;s Vest" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #HV2216 HV Men&#x27;s Vest">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6318.jpg" alt="#HV2216 HV Men&#x27;s Vest" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#HV2216</div>
+                <div class="pc-name">HV Men&#x27;s Vest</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6318.jpg" alt="#HV2216 HV Men&#x27;s Vest" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#HV2216 HV Men&#x27;s Vest</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester with PVC coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester with PVC coating</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>Local quality reflective tape, elastic armholes</div>
+                <div class="spec"><span class="k">Others:</span>Local quality reflective tape, elastic armholes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="7" data-code="#SS6623" data-name="HV Softshell Jacket" data-full="#SS6623 HV Softshell Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #SS6623 HV Softshell Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6322.jpg" alt="#SS6623 HV Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6623</div>
+                <div class="pc-name">HV Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6322.jpg" alt="#SS6623 HV Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#SS6623 HV Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Reflective tapes:</span>Local quality reflective tape</div>
+                <div class="spec"><span class="k">Reflective tapes:</span>Local quality reflective tape</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="8" data-code="#EN1369" data-name="HV Men&#x27;s Padding Jacket" data-full="#EN1369 HV Men&#x27;s Padding Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #EN1369 HV Men&#x27;s Padding Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6340.jpg" alt="#EN1369 HV Men&#x27;s Padding Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#EN1369</div>
+                <div class="pc-name">HV Men&#x27;s Padding Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6340.jpg" alt="#EN1369 HV Men&#x27;s Padding Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#EN1369 HV Men&#x27;s Padding Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:1</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:1</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>concealed hood &amp; local reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>concealed hood &amp; local reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="9" data-code="#EN0250" data-name="HV Men&#x27;s Parka Jacket" data-full="#EN0250 HV Men&#x27;s Parka Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #EN0250 HV Men&#x27;s Parka Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6342.jpg" alt="#EN0250 HV Men&#x27;s Parka Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#EN0250</div>
+                <div class="pc-name">HV Men&#x27;s Parka Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6342.jpg" alt="#EN0250 HV Men&#x27;s Parka Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#EN0250 HV Men&#x27;s Parka Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>Rib collar, bottom &amp; cuffs</div>
+                <div class="spec"><span class="k">Others:</span>Rib collar, bottom &amp; cuffs</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="10" data-code="#WK2205" data-name="HV Men&#x27;s Parka Jacket" data-full="#WK2205 HV Men&#x27;s Parka Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #WK2205 HV Men&#x27;s Parka Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6346.jpg" alt="#WK2205 HV Men&#x27;s Parka Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2205</div>
+                <div class="pc-name">HV Men&#x27;s Parka Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6346.jpg" alt="#WK2205 HV Men&#x27;s Parka Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#WK2205 HV Men&#x27;s Parka Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>Rib collar, bottom &amp; cuffs;3M-8906 reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>Rib collar, bottom &amp; cuffs;3M-8906 reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="11" data-code="#EN1370" data-name="HV Men&#x27;s Padding Jacket" data-full="#EN1370 HV Men&#x27;s Padding Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #EN1370 HV Men&#x27;s Padding Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6350.jpg" alt="#EN1370 HV Men&#x27;s Padding Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#EN1370</div>
+                <div class="pc-name">HV Men&#x27;s Padding Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6350.jpg" alt="#EN1370 HV Men&#x27;s Padding Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#EN1370 HV Men&#x27;s Padding Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:1</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:1</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>concealed hood &amp; local reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>concealed hood &amp; local reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="12" data-code="#EN0252" data-name="HV Men&#x27;s Padding Jacket 3 in 1" data-full="#EN0252 HV Men&#x27;s Padding Jacket 3 in 1" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #EN0252 HV Men&#x27;s Padding Jacket 3 in 1">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6370.jpg" alt="#EN0252 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#EN0252</div>
+                <div class="pc-name">HV Men&#x27;s Padding Jacket 3 in 1</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6370.jpg" alt="#EN0252 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#EN0252 HV Men&#x27;s Padding Jacket 3 in 1</div>
-              <div class="pdesc">
-                <div class="spec spec-group">Outer jacket</div>
+              <div class="pdesc" hidden><div class="spec spec-group">Outer jacket</div>
                 <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:3</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec spec-group">Inner jacket</div>
                 <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:3</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes, concealed hood; inner jacket with detachable sleeves polar fleece</div>
+                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes, concealed hood; inner jacket with detachable sleeves polar fleece</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="13" data-code="#HV2214" data-name="HV Men&#x27;s Vest" data-full="#HV2214 HV Men&#x27;s Vest" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #HV2214 HV Men&#x27;s Vest">
+              <div class="pc-thumb"><img src="images/hivis/IMG_6620.jpg" alt="#HV2214 HV Men&#x27;s Vest" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#HV2214</div>
+                <div class="pc-name">HV Men&#x27;s Vest</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_6620.jpg" alt="#HV2214 HV Men&#x27;s Vest" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#HV2214 HV Men&#x27;s Vest</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="14" data-code="#SS6607" data-name="HV Softshell Jacket" data-full="#SS6607 HV Softshell Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #SS6607 HV Softshell Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_7586.jpg" alt="#SS6607 HV Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6607</div>
+                <div class="pc-name">HV Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_7586.jpg" alt="#SS6607 HV Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#SS6607 HV Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Reflective tapes:</span>Local quality reflective tapes</div>
+                <div class="spec"><span class="k">Reflective tapes:</span>Local quality reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="15" data-code="#EN0400" data-name="HV Men&#x27;s Work Jacket" data-full="#EN0400 HV Men&#x27;s Work Jacket" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #EN0400 HV Men&#x27;s Work Jacket">
+              <div class="pc-thumb"><img src="images/hivis/IMG_7662.jpg" alt="#EN0400 HV Men&#x27;s Work Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#EN0400</div>
+                <div class="pc-name">HV Men&#x27;s Work Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_7662.jpg" alt="#EN0400 HV Men&#x27;s Work Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#EN0400 HV Men&#x27;s Work Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>300D polyester oxford with PVC coating</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="hivis" data-idx="16" data-code="#WK2228" data-name="HV Men&#x27;s Padding Jacket 3 in 1" data-full="#WK2228 HV Men&#x27;s Padding Jacket 3 in 1" data-cat="High Visibility" tabindex="0" role="button" aria-label="View details for #WK2228 HV Men&#x27;s Padding Jacket 3 in 1">
+              <div class="pc-thumb"><img src="images/hivis/IMG_7673.jpg" alt="#WK2228 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2228</div>
+                <div class="pc-name">HV Men&#x27;s Padding Jacket 3 in 1</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="hivis">
-            <div class="thumb"><img src="images/hivis/IMG_7673.jpg" alt="#WK2228 HV Men&#x27;s Padding Jacket 3 in 1" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">High Visibility</span>
-              <div class="name">#WK2228 HV Men&#x27;s Padding Jacket 3 in 1</div>
-              <div class="pdesc">
-                <div class="spec spec-group">Outer jacket</div>
+              <div class="pdesc" hidden><div class="spec spec-group">Outer jacket</div>
                 <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:3</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec spec-group">Inner jacket</div>
                 <div class="spec"><span class="k">Shell:</span>300D polyester oxford with waterproof PU coating, EN343 3:3</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes, concealed hood; inner jacket with detachable sleeves polar fleece</div>
+                <div class="spec"><span class="k">Others:</span>3M-8906 reflective tapes, concealed hood; inner jacket with detachable sleeves polar fleece</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="17" data-code="#WKB221" data-name="HI-VIZ PANTS" data-full="#WKB221 HI-VIZ PANTS" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WKB221 HI-VIZ PANTS">
+              <div class="pc-thumb"><img src="images/workwear/DSC_2322.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WKB221</div>
+                <div class="pc-name">HI-VIZ PANTS</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/DSC_2322.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WKB221 HI-VIZ PANTS</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
                 <div class="spec"><span class="k">Contrast:</span>100% polyester oxford, can be put knee pad inside knee pocket</div>
-                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="18" data-code="#WKB221" data-name="HI-VIZ PANTS" data-full="#WKB221 HI-VIZ PANTS" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WKB221 HI-VIZ PANTS">
+              <div class="pc-thumb"><img src="images/workwear/DSC_2323.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WKB221</div>
+                <div class="pc-name">HI-VIZ PANTS</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/DSC_2323.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WKB221 HI-VIZ PANTS</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
                 <div class="spec"><span class="k">Contrast:</span>100% polyester oxford, can be put knee pad inside knee pocket</div>
-                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="19" data-code="#WKB221" data-name="HI-VIZ PANTS" data-full="#WKB221 HI-VIZ PANTS" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WKB221 HI-VIZ PANTS">
+              <div class="pc-thumb"><img src="images/workwear/DSC_2324.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WKB221</div>
+                <div class="pc-name">HI-VIZ PANTS</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/DSC_2324.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WKB221 HI-VIZ PANTS</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
                 <div class="spec"><span class="k">Contrast:</span>100% polyester oxford, can be put knee pad inside knee pocket</div>
-                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="20" data-code="#WKB221" data-name="HI-VIZ PANTS" data-full="#WKB221 HI-VIZ PANTS" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WKB221 HI-VIZ PANTS">
+              <div class="pc-thumb"><img src="images/workwear/DSC_2337.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WKB221</div>
+                <div class="pc-name">HI-VIZ PANTS</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/DSC_2337.jpg" alt="#WKB221 HI-VIZ PANTS" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WKB221 HI-VIZ PANTS</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>54% polyester 46% cotton</div>
                 <div class="spec"><span class="k">Contrast:</span>100% polyester oxford, can be put knee pad inside knee pocket</div>
-                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div>
+                <div class="spec"><span class="k">Others:</span>Local quality reflective tapes</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="21" data-code="#WK2255" data-name="Denim Pants" data-full="#WK2255 Denim Pants" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2255 Denim Pants">
+              <div class="pc-thumb"><img src="images/workwear/IMG_0841.jpg" alt="#WK2255 Denim Pants" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2255</div>
+                <div class="pc-name">Denim Pants</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_0841.jpg" alt="#WK2255 Denim Pants" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2255 Denim Pants</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>65% polyester 35% coton canvas 300gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>65% polyester 35% coton canvas 300gsm</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="22" data-code="#WK2252" data-name="Denim Pants" data-full="#WK2252 Denim Pants" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2252 Denim Pants">
+              <div class="pc-thumb"><img src="images/workwear/IMG_0866.jpg" alt="#WK2252 Denim Pants" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2252</div>
+                <div class="pc-name">Denim Pants</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_0866.jpg" alt="#WK2252 Denim Pants" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2252 Denim Pants</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>65% polyester 35% coton canvas 300gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>65% polyester 35% coton canvas 300gsm</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="23" data-code="#WK2250" data-name="BIBPANTS" data-full="#WK2250 BIBPANTS" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2250 BIBPANTS">
+              <div class="pc-thumb"><img src="images/workwear/IMG_0897.jpg" alt="#WK2250 BIBPANTS" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2250</div>
+                <div class="pc-name">BIBPANTS</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_0897.jpg" alt="#WK2250 BIBPANTS" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2250 BIBPANTS</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>65% polyester 35% cotton</div>
-                <div class="spec"><span class="k">Contrast:</span>100% polyester oxford, can be put knee pad inside knee pocket</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>65% polyester 35% cotton</div>
+                <div class="spec"><span class="k">Contrast:</span>100% polyester oxford, can be put knee pad inside knee pocket</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="24" data-code="#WK2251" data-name="Denim Jacket" data-full="#WK2251 Denim Jacket" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2251 Denim Jacket">
+              <div class="pc-thumb"><img src="images/workwear/IMG_0935.jpg" alt="#WK2251 Denim Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2251</div>
+                <div class="pc-name">Denim Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_0935.jpg" alt="#WK2251 Denim Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2251 Denim Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>65% polyester 35% coton canvas 300gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>65% polyester 35% coton canvas 300gsm</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="25" data-code="#WK2230" data-name="Men&#x27;s Work Shirt S/S" data-full="#WK2230 Men&#x27;s Work Shirt S/S" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2230 Men&#x27;s Work Shirt S/S">
+              <div class="pc-thumb"><img src="images/workwear/IMG_6649.jpg" alt="#WK2230 Men&#x27;s Work Shirt S/S" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2230</div>
+                <div class="pc-name">Men&#x27;s Work Shirt S/S</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_6649.jpg" alt="#WK2230 Men&#x27;s Work Shirt S/S" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2230 Men&#x27;s Work Shirt S/S</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 190gsm</div>
-                <div class="spec"><span class="k">Contrast:</span>500D Cordura at pocket</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 190gsm</div>
+                <div class="spec"><span class="k">Contrast:</span>500D Cordura at pocket</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="26" data-code="#WK2231" data-name="Men&#x27;s Work Shirt L/S" data-full="#WK2231 Men&#x27;s Work Shirt L/S" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2231 Men&#x27;s Work Shirt L/S">
+              <div class="pc-thumb"><img src="images/workwear/IMG_6658.jpg" alt="#WK2231 Men&#x27;s Work Shirt L/S" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2231</div>
+                <div class="pc-name">Men&#x27;s Work Shirt L/S</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_6658.jpg" alt="#WK2231 Men&#x27;s Work Shirt L/S" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2231 Men&#x27;s Work Shirt L/S</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 190gsm</div>
-                <div class="spec"><span class="k">Contrast:</span>500D Cordura at pocket</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 190gsm</div>
+                <div class="spec"><span class="k">Contrast:</span>500D Cordura at pocket</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="27" data-code="#WK2233" data-name="Men&#x27;s Work Pants" data-full="#WK2233 Men&#x27;s Work Pants" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2233 Men&#x27;s Work Pants">
+              <div class="pc-thumb"><img src="images/workwear/IMG_7373.jpg" alt="#WK2233 Men&#x27;s Work Pants" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2233</div>
+                <div class="pc-name">Men&#x27;s Work Pants</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_7373.jpg" alt="#WK2233 Men&#x27;s Work Pants" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2233 Men&#x27;s Work Pants</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
-                <div class="spec"><span class="k">Contrast:</span>500D Cordura at knee and back pocket</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
+                <div class="spec"><span class="k">Contrast:</span>500D Cordura at knee and back pocket</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="28" data-code="#WK2232" data-name="Men&#x27;s Work Shorts" data-full="#WK2232 Men&#x27;s Work Shorts" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2232 Men&#x27;s Work Shorts">
+              <div class="pc-thumb"><img src="images/workwear/IMG_7378.jpg" alt="#WK2232 Men&#x27;s Work Shorts" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2232</div>
+                <div class="pc-name">Men&#x27;s Work Shorts</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_7378.jpg" alt="#WK2232 Men&#x27;s Work Shorts" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2232 Men&#x27;s Work Shorts</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
-                <div class="spec"><span class="k">Contrast:</span>500D Cordura at back pocket</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
+                <div class="spec"><span class="k">Contrast:</span>500D Cordura at back pocket</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="29" data-code="#WK2234" data-name="Men&#x27;s Work Pants" data-full="#WK2234 Men&#x27;s Work Pants" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2234 Men&#x27;s Work Pants">
+              <div class="pc-thumb"><img src="images/workwear/IMG_7389.jpg" alt="#WK2234 Men&#x27;s Work Pants" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2234</div>
+                <div class="pc-name">Men&#x27;s Work Pants</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_7389.jpg" alt="#WK2234 Men&#x27;s Work Pants" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2234 Men&#x27;s Work Pants</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
-                <div class="spec"><span class="k">Contrast:</span>500D Cordura at knee and back pocket</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
+                <div class="spec"><span class="k">Contrast:</span>500D Cordura at knee and back pocket</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="30" data-code="#WK2235" data-name="Men&#x27;s Work Pants" data-full="#WK2235 Men&#x27;s Work Pants" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2235 Men&#x27;s Work Pants">
+              <div class="pc-thumb"><img src="images/workwear/IMG_7394.jpg" alt="#WK2235 Men&#x27;s Work Pants" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2235</div>
+                <div class="pc-name">Men&#x27;s Work Pants</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_7394.jpg" alt="#WK2235 Men&#x27;s Work Pants" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2235 Men&#x27;s Work Pants</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
-                <div class="spec"><span class="k">Contrast:</span>500D Cordura at knee and back pocket</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>80% polyester 20% cotton with Teflon treatment 280gsm</div>
+                <div class="spec"><span class="k">Contrast:</span>500D Cordura at knee and back pocket</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="31" data-code="#WK2236" data-name="Men&#x27;s Work Pants" data-full="#WK2236 Men&#x27;s Work Pants" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2236 Men&#x27;s Work Pants">
+              <div class="pc-thumb"><img src="images/workwear/IMG_7403.jpg" alt="#WK2236 Men&#x27;s Work Pants" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2236</div>
+                <div class="pc-name">Men&#x27;s Work Pants</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/workwear/IMG_7403.jpg" alt="#WK2236 Men&#x27;s Work Pants" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2236 Men&#x27;s Work Pants</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% cotton twill 280gsm</div>
-                <div class="spec"><span class="k">Others:</span>YKK zipper</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% cotton twill 280gsm</div>
+                <div class="spec"><span class="k">Others:</span>YKK zipper</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="32" data-code="#MF5011" data-name="Men&#x27;s Padding Jacket" data-full="#MF5011 Men&#x27;s Padding Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #MF5011 Men&#x27;s Padding Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6379.jpg" alt="#MF5011 Men&#x27;s Padding Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#MF5011</div>
+                <div class="pc-name">Men&#x27;s Padding Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6379.jpg" alt="#MF5011 Men&#x27;s Padding Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#MF5011 Men&#x27;s Padding Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% nylon dobby fabric with PU milky coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% nylon dobby fabric with PU milky coating</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="33" data-code="#MHF12J" data-name="Men&#x27;s Jacket" data-full="#MHF12J Men&#x27;s Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #MHF12J Men&#x27;s Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6387.jpg" alt="#MHF12J Men&#x27;s Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#MHF12J</div>
+                <div class="pc-name">Men&#x27;s Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6387.jpg" alt="#MHF12J Men&#x27;s Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#MHF12J Men&#x27;s Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester pongee with TPU coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester pongee with TPU coating</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester mesh</div>
-                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div>
+                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="34" data-code="#SD5005" data-name="Men&#x27;s Jacket" data-full="#SD5005 Men&#x27;s Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SD5005 Men&#x27;s Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6410.jpg" alt="#SD5005 Men&#x27;s Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SD5005</div>
+                <div class="pc-name">Men&#x27;s Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6410.jpg" alt="#SD5005 Men&#x27;s Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SD5005 Men&#x27;s Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester pongee with TPU coating</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester mesh</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester pongee with TPU coating</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester mesh</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="35" data-code="#SD5004" data-name="Men&#x27;s Jacket" data-full="#SD5004 Men&#x27;s Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SD5004 Men&#x27;s Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6428.jpg" alt="#SD5004 Men&#x27;s Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SD5004</div>
+                <div class="pc-name">Men&#x27;s Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6428.jpg" alt="#SD5004 Men&#x27;s Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SD5004 Men&#x27;s Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester pongee with TPU coating</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester mesh</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester pongee with TPU coating</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester mesh</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="36" data-code="#SS6525" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6525 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6525 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6437.jpg" alt="#SS6525 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6525</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6437.jpg" alt="#SS6525 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6525 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Others:</span>Waterproof zippers &amp; reflective piping</div>
+                <div class="spec"><span class="k">Others:</span>Waterproof zippers &amp; reflective piping</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="37" data-code="#SS6613" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6613 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6613 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6447.jpg" alt="#SS6613 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6613</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6447.jpg" alt="#SS6613 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6613 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
-                <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+                <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="38" data-code="#WK2212" data-name="Men&#x27;s Jacket" data-full="#WK2212 Men&#x27;s Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #WK2212 Men&#x27;s Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6458.jpg" alt="#WK2212 Men&#x27;s Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2212</div>
+                <div class="pc-name">Men&#x27;s Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6458.jpg" alt="#WK2212 Men&#x27;s Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#WK2212 Men&#x27;s Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% nylon dobby fabric with PU coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% nylon dobby fabric with PU coating</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 80gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="39" data-code="#WK2211" data-name="Men&#x27;s Parka Jacket" data-full="#WK2211 Men&#x27;s Parka Jacket" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #WK2211 Men&#x27;s Parka Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6491.jpg" alt="#WK2211 Men&#x27;s Parka Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#WK2211</div>
+                <div class="pc-name">Men&#x27;s Parka Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/outdoor/IMG_6491.jpg" alt="#WK2211 Men&#x27;s Parka Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#WK2211 Men&#x27;s Parka Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>400Dx500D taslon oxford with PU coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>400Dx500D taslon oxford with PU coating</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
-                <div class="spec"><span class="k">Others:</span>reflective piping</div>
+                <div class="spec"><span class="k">Others:</span>reflective piping</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="40" data-code="#MF5017" data-name="2 in 1 Men&#x27;s Parka Jacket" data-full="#MF5017 2 in 1 Men&#x27;s Parka Jacket" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #MF5017 2 in 1 Men&#x27;s Parka Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6495.jpg" alt="#MF5017 2 in 1 Men&#x27;s Parka Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#MF5017</div>
+                <div class="pc-name">2 in 1 Men&#x27;s Parka Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/outdoor/IMG_6495.jpg" alt="#MF5017 2 in 1 Men&#x27;s Parka Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#MF5017 2 in 1 Men&#x27;s Parka Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>400Dx500D taslon oxford with PU coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>400Dx500D taslon oxford with PU coating</div>
                 <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
-                <div class="spec"><span class="k">Others:</span>with polar fleece inner jacket</div>
+                <div class="spec"><span class="k">Others:</span>with polar fleece inner jacket</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="41" data-code="#SS6614" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6614 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6614 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6525.jpg" alt="#SS6614 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6614</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6525.jpg" alt="#SS6614 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6614 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Others:</span>Reflective piping</div>
+                <div class="spec"><span class="k">Others:</span>Reflective piping</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="42" data-code="#MF5018" data-name="Men&#x27;s Jacket" data-full="#MF5018 Men&#x27;s Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #MF5018 Men&#x27;s Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6541.jpg" alt="#MF5018 Men&#x27;s Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#MF5018</div>
+                <div class="pc-name">Men&#x27;s Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6541.jpg" alt="#MF5018 Men&#x27;s Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#MF5018 Men&#x27;s Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% nylon dobby fabric with PU coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% nylon dobby fabric with PU coating</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 80gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="43" data-code="#MF5019" data-name="Men&#x27;s Jacket" data-full="#MF5019 Men&#x27;s Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #MF5019 Men&#x27;s Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6547.jpg" alt="#MF5019 Men&#x27;s Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#MF5019</div>
+                <div class="pc-name">Men&#x27;s Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_6547.jpg" alt="#MF5019 Men&#x27;s Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#MF5019 Men&#x27;s Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester taslon ripstop fabric with PU coating</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester mesh upper and taffeta at bottom</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester taslon ripstop fabric with PU coating</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester mesh upper and taffeta at bottom</div></div>
+            </article>
+            <article class="product-card" data-category="workwear" data-idx="44" data-code="#MF5021" data-name="Men&#x27;s Parka Jacket" data-full="#MF5021 Men&#x27;s Parka Jacket" data-cat="Workwear" tabindex="0" role="button" aria-label="View details for #MF5021 Men&#x27;s Parka Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_6557.jpg" alt="#MF5021 Men&#x27;s Parka Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#MF5021</div>
+                <div class="pc-name">Men&#x27;s Parka Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="workwear">
-            <div class="thumb"><img src="images/outdoor/IMG_6557.jpg" alt="#MF5021 Men&#x27;s Parka Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Workwear</span>
-              <div class="name">#MF5021 Men&#x27;s Parka Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% nylon taslon ripstop fabric with PU coating</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% nylon taslon ripstop fabric with PU coating</div>
                 <div class="spec"><span class="k">Padding:</span>100% polyester 160gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="45" data-code="#LF2220" data-name="Ladies Lightweight Jacket" data-full="#LF2220 Ladies Lightweight Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #LF2220 Ladies Lightweight Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7142.jpg" alt="#LF2220 Ladies Lightweight Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#LF2220</div>
+                <div class="pc-name">Ladies Lightweight Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7142.jpg" alt="#LF2220 Ladies Lightweight Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#LF2220 Ladies Lightweight Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester 228T Taslon with PU coating, waterproof 2000mm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester 228T Taslon with PU coating, waterproof 2000mm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="46" data-code="#LF6001" data-name="Ladies Lightweight Jacket" data-full="#LF6001 Ladies Lightweight Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #LF6001 Ladies Lightweight Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7152.jpg" alt="#LF6001 Ladies Lightweight Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#LF6001</div>
+                <div class="pc-name">Ladies Lightweight Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7152.jpg" alt="#LF6001 Ladies Lightweight Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#LF6001 Ladies Lightweight Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester 228T Taslon with PU coating, waterproof 2000mm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester 228T Taslon with PU coating, waterproof 2000mm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="47" data-code="#LF6007" data-name="Ladies Lightweight Jacket" data-full="#LF6007 Ladies Lightweight Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #LF6007 Ladies Lightweight Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7159.jpg" alt="#LF6007 Ladies Lightweight Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#LF6007</div>
+                <div class="pc-name">Ladies Lightweight Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7159.jpg" alt="#LF6007 Ladies Lightweight Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#LF6007 Ladies Lightweight Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester 228T Taslon with PU coating, waterproof 2000mm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester 228T Taslon with PU coating, waterproof 2000mm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="48" data-code="#SS6618" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6618 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6618 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7559.jpg" alt="#SS6618 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6618</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7559.jpg" alt="#SS6618 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6618 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+                <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="49" data-code="#SS6619" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6619 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6619 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7564.jpg" alt="#SS6619 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6619</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
+              </div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+                <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="50" data-code="#SS6621" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6621 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6621 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7607.jpg" alt="#SS6621 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6621</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
+              </div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
+                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="51" data-code="#SS6602" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6602 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6602 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7618.jpg" alt="#SS6602 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6602</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7564.jpg" alt="#SS6619 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6619 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
+                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="52" data-code="#SS6622" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6622 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6622 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7642.jpg" alt="#SS6622 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6622</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7607.jpg" alt="#SS6621 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6621 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div>
+                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="53" data-code="#SS6612" data-name="Men&#x27;s Softshell Jacket" data-full="#SS6612 Men&#x27;s Softshell Jacket" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6612 Men&#x27;s Softshell Jacket">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7650.jpg" alt="#SS6612 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6612</div>
+                <div class="pc-name">Men&#x27;s Softshell Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7618.jpg" alt="#SS6602 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6602 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div>
+                <div class="spec"><span class="k">Others:</span>Reflective piping</div></div>
+            </article>
+            <article class="product-card" data-category="outdoor" data-idx="54" data-code="#SS6601" data-name="Men&#x27;s Softshell Vest" data-full="#SS6601 Men&#x27;s Softshell Vest" data-cat="Outdoor &amp; Softshell" tabindex="0" role="button" aria-label="View details for #SS6601 Men&#x27;s Softshell Vest">
+              <div class="pc-thumb"><img src="images/outdoor/IMG_7684.jpg" alt="#SS6601 Men&#x27;s Softshell Vest" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#SS6601</div>
+                <div class="pc-name">Men&#x27;s Softshell Vest</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7642.jpg" alt="#SS6622 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6622 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
                 <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Others:</span>Waterproof zippers</div>
+                <div class="spec"><span class="k">Others:</span>Reflective piping</div></div>
+            </article>
+            <article class="product-card" data-category="fleece" data-idx="55" data-code="#PF0286" data-name="Men&#x27;s Fleece Jacket" data-full="#PF0286 Men&#x27;s Fleece Jacket" data-cat="Fleece" tabindex="0" role="button" aria-label="View details for #PF0286 Men&#x27;s Fleece Jacket">
+              <div class="pc-thumb"><img src="images/fleece/IMG_6501.jpg" alt="#PF0286 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#PF0286</div>
+                <div class="pc-name">Men&#x27;s Fleece Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7650.jpg" alt="#SS6612 Men&#x27;s Softshell Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6612 Men&#x27;s Softshell Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
-                <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Others:</span>Reflective piping</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div></div>
+            </article>
+            <article class="product-card" data-category="fleece" data-idx="56" data-code="#PF0287" data-name="Men&#x27;s Fleece Jacket" data-full="#PF0287 Men&#x27;s Fleece Jacket" data-cat="Fleece" tabindex="0" role="button" aria-label="View details for #PF0287 Men&#x27;s Fleece Jacket">
+              <div class="pc-thumb"><img src="images/fleece/IMG_6507.jpg" alt="#PF0287 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#PF0287</div>
+                <div class="pc-name">Men&#x27;s Fleece Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="outdoor">
-            <div class="thumb"><img src="images/outdoor/IMG_7684.jpg" alt="#SS6601 Men&#x27;s Softshell Vest" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Outdoor & Softshell</span>
-              <div class="name">#SS6601 Men&#x27;s Softshell Vest</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>94% polyester 6% spandex with TPU &amp; fleece lamination 320gsm</div>
-                <div class="spec"><span class="k">Waterproof:</span>5000mm, Breathable 3000mvp</div>
-                <div class="spec"><span class="k">Others:</span>Reflective piping</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div></div>
+            </article>
+            <article class="product-card" data-category="fleece" data-idx="57" data-code="#PF2217" data-name="Men&#x27;s Fleece Jacket" data-full="#PF2217 Men&#x27;s Fleece Jacket" data-cat="Fleece" tabindex="0" role="button" aria-label="View details for #PF2217 Men&#x27;s Fleece Jacket">
+              <div class="pc-thumb"><img src="images/fleece/IMG_6513.jpg" alt="#PF2217 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#PF2217</div>
+                <div class="pc-name">Men&#x27;s Fleece Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="fleece">
-            <div class="thumb"><img src="images/fleece/IMG_6501.jpg" alt="#PF0286 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Fleece</span>
-              <div class="name">#PF0286 Men&#x27;s Fleece Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div></div>
+            </article>
+            <article class="product-card" data-category="fleece" data-idx="58" data-code="#PF2229" data-name="Men&#x27;s Fleece Jacket" data-full="#PF2229 Men&#x27;s Fleece Jacket" data-cat="Fleece" tabindex="0" role="button" aria-label="View details for #PF2229 Men&#x27;s Fleece Jacket">
+              <div class="pc-thumb"><img src="images/fleece/IMG_6521.jpg" alt="#PF2229 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#PF2229</div>
+                <div class="pc-name">Men&#x27;s Fleece Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="fleece">
-            <div class="thumb"><img src="images/fleece/IMG_6507.jpg" alt="#PF0287 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Fleece</span>
-              <div class="name">#PF0287 Men&#x27;s Fleece Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div></div>
+            </article>
+            <article class="product-card" data-category="fleece" data-idx="59" data-code="#PF2204" data-name="Men&#x27;s Fleece Vest" data-full="#PF2204 Men&#x27;s Fleece Vest" data-cat="Fleece" tabindex="0" role="button" aria-label="View details for #PF2204 Men&#x27;s Fleece Vest">
+              <div class="pc-thumb"><img src="images/fleece/IMG_6627.jpg" alt="#PF2204 Men&#x27;s Fleece Vest" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#PF2204</div>
+                <div class="pc-name">Men&#x27;s Fleece Vest</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="fleece">
-            <div class="thumb"><img src="images/fleece/IMG_6513.jpg" alt="#PF2217 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Fleece</span>
-              <div class="name">#PF2217 Men&#x27;s Fleece Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div></div>
+            </article>
+            <article class="product-card" data-category="fleece" data-idx="60" data-code="#PF1298" data-name="Men&#x27;s Fleece Jacket" data-full="#PF1298 Men&#x27;s Fleece Jacket" data-cat="Fleece" tabindex="0" role="button" aria-label="View details for #PF1298 Men&#x27;s Fleece Jacket">
+              <div class="pc-thumb"><img src="images/fleece/IMG_7071.jpg" alt="#PF1298 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#PF1298</div>
+                <div class="pc-name">Men&#x27;s Fleece Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="fleece">
-            <div class="thumb"><img src="images/fleece/IMG_6521.jpg" alt="#PF2229 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Fleece</span>
-              <div class="name">#PF2229 Men&#x27;s Fleece Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div></div>
+            </article>
+            <article class="product-card" data-category="fleece" data-idx="61" data-code="#PF0298" data-name="Men&#x27;s Fleece Jacket" data-full="#PF0298 Men&#x27;s Fleece Jacket" data-cat="Fleece" tabindex="0" role="button" aria-label="View details for #PF0298 Men&#x27;s Fleece Jacket">
+              <div class="pc-thumb"><img src="images/fleece/IMG_7082.jpg" alt="#PF0298 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
+              <div class="pc-info">
+                <div class="pc-code">#PF0298</div>
+                <div class="pc-name">Men&#x27;s Fleece Jacket</div>
+                <button class="pc-details" type="button">View Details <span aria-hidden="true">&rarr;</span></button>
               </div>
+              <div class="pdesc" hidden><div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
+                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div></div>
+            </article>
             </div>
-          </div>
-          <div class="product-card" data-category="fleece">
-            <div class="thumb"><img src="images/fleece/IMG_6627.jpg" alt="#PF2204 Men&#x27;s Fleece Vest" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Fleece</span>
-              <div class="name">#PF2204 Men&#x27;s Fleece Vest</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div>
-              </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="fleece">
-            <div class="thumb"><img src="images/fleece/IMG_7071.jpg" alt="#PF1298 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Fleece</span>
-              <div class="name">#PF1298 Men&#x27;s Fleece Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div>
-              </div>
-            </div>
-          </div>
-          <div class="product-card" data-category="fleece">
-            <div class="thumb"><img src="images/fleece/IMG_7082.jpg" alt="#PF0298 Men&#x27;s Fleece Jacket" loading="lazy" /></div>
-            <div class="body">
-              <span class="tag">Fleece</span>
-              <div class="name">#PF0298 Men&#x27;s Fleece Jacket</div>
-              <div class="pdesc">
-                <div class="spec"><span class="k">Shell:</span>100% polyester polar fleece 280gsm</div>
-                <div class="spec"><span class="k">Lining:</span>100% polyester taffeta lining</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section bg-navy" id="inquiry">
-      <div class="container">
-        <div class="inquiry-grid">
-          <div class="inquiry-content reveal">
-            <p class="eyebrow">Custom Orders</p>
-            <h2 class="h2">Can't Find Exactly What You Need?</h2>
-            <p class="lead">We develop custom styles, fabrics, colors and labels based on your specifications. Send us your tech pack or reference sample and we will create a solution.</p>
-            <a href="contact.html" class="btn btn-light">Request Custom Development</a>
-          </div>
-          <div class="inquiry-form reveal reveal-delay-1">
-            <h3 class="h3">Quick Inquiry</h3>
-            <p class="sub">Tell us which products you are interested in.</p>
-            <form>
-              <div class="form-group"><label>Your Name</label><input type="text" name="name" required /></div>
-              <div class="form-group"><label>Email</label><input type="email" name="email" required /></div>
-              <div class="form-group"><label>Product Interest</label><input type="text" name="product" placeholder="e.g. Hi-vis vest, workwear jacket" /></div>
-              <div class="form-group"><label>Message</label><textarea name="message" placeholder="Quantity, target standards, delivery country..."></textarea></div>
-              <button type="submit" class="btn btn-primary">Send Inquiry</button>
-              <p class="form-note">This opens your email client. We can connect a live form later.</p>
-            </form>
+            <p class="catalog-empty" id="catalogEmpty" hidden>No styles match your selection. Try another category or search term.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
+
+  <!-- Product detail dialog -->
+  <div class="product-modal" id="productModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pmName">
+    <div class="pm-backdrop" data-close></div>
+    <div class="pm-panel">
+      <button class="pm-close" type="button" data-close aria-label="Close details">&times;</button>
+      <div class="pm-media"><img id="pmImg" src="" alt="" /></div>
+      <div class="pm-body">
+        <div class="pm-tag" id="pmTag"></div>
+        <div class="pm-code" id="pmCode"></div>
+        <h3 class="pm-name" id="pmName"></h3>
+        <div class="pm-specs" id="pmSpecs"></div>
+        <a class="btn btn-primary pm-inquire" id="pmInquire" href="contact.html">Inquire about this style <span aria-hidden="true">&rarr;</span></a>
+        <div class="pm-nav">
+          <button class="pm-step" id="pmPrev" type="button">&larr; Previous</button>
+          <span class="pm-pos" id="pmPos"></span>
+          <button class="pm-step" id="pmNext" type="button">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <footer class="site-footer">
     <div class="container">
@@ -857,6 +808,107 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
 
+  <script>
+  (function initCatalog() {
+    const grid = document.getElementById('productGallery');
+    const cards = Array.from(grid.querySelectorAll('.product-card'));
+    const catBtns = Array.from(document.querySelectorAll('.cat-btn'));
+    const search = document.getElementById('productSearch');
+    const resultCount = document.getElementById('resultCount');
+    const empty = document.getElementById('catalogEmpty');
+    let activeCat = 'all';
+
+    function applyFilter() {
+      const q = (search.value || '').trim().toLowerCase();
+      let shown = 0;
+      cards.forEach(card => {
+        const okCat = activeCat === 'all' || card.dataset.category === activeCat;
+        const hay = (card.dataset.code + ' ' + card.dataset.name + ' ' + card.dataset.full + ' ' + card.dataset.cat).toLowerCase();
+        const okQ = !q || hay.includes(q);
+        const show = okCat && okQ;
+        card.style.display = show ? '' : 'none';
+        if (show) shown++;
+      });
+      resultCount.textContent = shown;
+      empty.hidden = shown !== 0;
+      return shown;
+    }
+
+    catBtns.forEach(btn => btn.addEventListener('click', () => {
+      catBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = btn.dataset.filter;
+      applyFilter();
+    }));
+    search.addEventListener('input', applyFilter);
+
+    // --- Detail dialog ---
+    const modal = document.getElementById('productModal');
+    const pmImg = document.getElementById('pmImg');
+    const pmTag = document.getElementById('pmTag');
+    const pmCode = document.getElementById('pmCode');
+    const pmName = document.getElementById('pmName');
+    const pmSpecs = document.getElementById('pmSpecs');
+    const pmInquire = document.getElementById('pmInquire');
+    const pmPrev = document.getElementById('pmPrev');
+    const pmNext = document.getElementById('pmNext');
+    const pmPos = document.getElementById('pmPos');
+    let visibleCards = [];
+    let curPos = 0;
+
+    function visibleList() {
+      return cards.filter(c => c.style.display !== 'none');
+    }
+
+    function render(idx) {
+      const card = visibleCards[idx];
+      if (!card) return;
+      curPos = idx;
+      pmImg.src = card.querySelector('.pc-thumb img').getAttribute('src');
+      pmImg.alt = card.dataset.full;
+      pmTag.textContent = card.dataset.cat;
+      pmCode.textContent = card.dataset.code;
+      pmName.textContent = card.dataset.name || card.dataset.full;
+      const desc = card.querySelector('.pdesc');
+      pmSpecs.innerHTML = desc ? desc.innerHTML : '';
+      pmInquire.href = 'contact.html?product=' + encodeURIComponent(card.dataset.full);
+      pmPos.textContent = (idx + 1) + ' / ' + visibleCards.length;
+      pmPrev.disabled = visibleCards.length < 2;
+      pmNext.disabled = visibleCards.length < 2;
+    }
+
+    function open(card) {
+      visibleCards = visibleList();
+      const idx = visibleCards.indexOf(card);
+      if (idx < 0) return;
+      render(idx);
+      modal.hidden = false;
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function close() {
+      modal.hidden = true;
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => open(card));
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(card); }
+      });
+    });
+    modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', close));
+    pmPrev.addEventListener('click', () => render((curPos - 1 + visibleCards.length) % visibleCards.length));
+    pmNext.addEventListener('click', () => render((curPos + 1) % visibleCards.length));
+    document.addEventListener('keydown', e => {
+      if (modal.hidden) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') pmPrev.click();
+      else if (e.key === 'ArrowRight') pmNext.click();
+    });
+  })();
+  </script>
   <script src="script.js"></script>
 </body>
 </html>
